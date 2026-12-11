@@ -18,7 +18,7 @@ Tested on Python 3.13 on Linux. macOS and Windows were not tested by the author;
 ## Quick start
 
 ```bash
-git clone <this repo url> && cd resume-job-retrieval
+git clone https://github.com/jadontrobinson/resume-job-retrieval.git && cd resume-job-retrieval
 python3 -m venv .venv && source .venv/bin/activate      # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
 
