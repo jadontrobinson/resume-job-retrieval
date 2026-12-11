@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+.cache/
+# large real dataset, re-create with: python scripts/download_open_jobs.py
+data/open_jobs.json
+.DS_Store

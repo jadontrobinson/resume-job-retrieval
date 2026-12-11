@@ -1,0 +1,14 @@
+# Core (CLI + evaluation)
+numpy>=1.24
+scipy>=1.10
+scikit-learn>=1.3
+
+# Web app and PDF resumes
+streamlit>=1.30
+pypdf>=4.0
+
+# Tests
+pytest>=7.0
+
+# Optional: neural dense retrieval (--dense minilm). Large download (PyTorch).
+# sentence-transformers>=2.7
