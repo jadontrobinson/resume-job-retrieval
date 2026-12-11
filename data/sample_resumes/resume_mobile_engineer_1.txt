@@ -1,0 +1,12 @@
+Casey Candidate
+Summary: 6 years of experience as a senior ios developer.
+
+Experience
+Fjord Travel - iOS Engineer
+- Shipped an app feature used by over a million people.
+- Migrated legacy screens to a modern declarative UI framework.
+- Reduced app launch time by 35% through lazy loading and profiling.
+- Implemented offline sync so users could work without connectivity.
+
+Skills: version control, restful services, kotlin, uikit, jetpack compose, swift, release pipelines, python 3, postgres
+Education: B.S. in Computer Science

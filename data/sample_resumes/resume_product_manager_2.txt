@@ -1,0 +1,12 @@
+Sam Candidate
+Summary: 1 years of experience as a associate product manager.
+
+Experience
+Atlas Logistics - Technical Product Manager
+- Owned the roadmap for a self-serve product, growing active users by 30%.
+- Interviewed customers weekly and turned insights into prioritized requirements.
+- Aligned sales, support, and engineering on a quarterly plan.
+- Wrote clear specs and managed trade-offs under tight deadlines.
+
+Skills: product roadmap, sql, discovery, sprint planning, leadership presentations, jira, success metrics, salesforce, sql
+Education: B.S. in Computer Science

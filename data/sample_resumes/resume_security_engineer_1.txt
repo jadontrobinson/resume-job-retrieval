@@ -1,0 +1,12 @@
+Taylor Candidate
+Summary: 2 years of experience as a detection engineer.
+
+Experience
+Brightloop - Security Engineer
+- Trained engineers on secure coding practices.
+- Rolled out sign-on and access policies across the company.
+- Performed assessments on web applications and tracked fixes to closure.
+- Scanned dependencies and containers for known weaknesses in CI.
+
+Skills: ec2, pandas scripts, incident handling, red teaming, dependency scanning, iam, threat modeling, sre, go language
+Education: B.S. in Computer Science

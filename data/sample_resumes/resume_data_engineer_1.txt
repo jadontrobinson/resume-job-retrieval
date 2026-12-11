@@ -1,0 +1,12 @@
+Alex Candidate
+Summary: 4 years of experience as a data engineer.
+
+Experience
+Lumen Works - Data Engineer
+- Tuned slow queries, reducing warehouse spend by 25%.
+- Migrated nightly jobs to an orchestrated workflow, cutting failures by 60%.
+- Wrote tests that caught schema changes before they broke reports.
+- Designed star-schema models used by analysts across the company.
+
+Skills: amazon web services, analytics engineering, relational databases, data pipelines, pandas scripts, event streaming, redshift, neural nets, keras
+Education: B.S. in Computer Science

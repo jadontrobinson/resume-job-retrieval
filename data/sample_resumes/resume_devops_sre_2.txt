@@ -1,0 +1,12 @@
+Morgan Candidate
+Summary: 6 years of experience as a site reliability engineer.
+
+Experience
+Northwind Labs - Site Reliability Engineer
+- Right-sized cloud resources, saving about 20% on monthly spend.
+- Led on-call response and cut mean time to recovery by 50%.
+- Moved services onto container orchestration to improve utilization.
+- Built deployment pipelines that shipped changes safely several times a day.
+
+Skills: k8s, pandas scripts, containers, release pipelines, site reliability engineering, go language, monitoring, python 3, jvm
+Education: B.S. in Computer Science

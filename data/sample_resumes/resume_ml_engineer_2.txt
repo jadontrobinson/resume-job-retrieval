@@ -1,0 +1,12 @@
+Jordan Candidate
+Summary: 1 years of experience as a ml engineer, ranking.
+
+Experience
+Pinecrest Software - ML Engineer, Ranking
+- Built an automated retraining job that kept production models fresh.
+- Trained and shipped a gradient-boosted ranking model that lifted click-through by 8%.
+- Set up dashboards that alert when prediction quality degrades.
+- Created a feature pipeline feeding both offline training and online predictions.
+
+Skills: k8s, aws, tensorflow, scikit-learn, mlops, containerization, deep learning, predictive models, hypothesis testing
+Education: B.S. in Computer Science

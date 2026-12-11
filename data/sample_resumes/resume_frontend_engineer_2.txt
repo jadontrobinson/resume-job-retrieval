@@ -1,0 +1,12 @@
+Casey Candidate
+Summary: 4 years of experience as a frontend engineer.
+
+Experience
+Harbor Analytics - Software Engineer, Web
+- Implemented accessible forms that passed accessibility audits.
+- Added end-to-end tests that cut UI regressions.
+- Rebuilt the dashboard in React, improving load time by 45%.
+- Worked with designers to ship a redesigned onboarding flow.
+
+Skills: graphql, release pipelines, component-based ui, ui design, rest apis, version control, javascript, react native, swift
+Education: B.S. in Computer Science

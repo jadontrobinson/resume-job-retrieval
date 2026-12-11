@@ -1,0 +1,12 @@
+Casey Candidate
+Summary: 6 years of experience as a devops engineer.
+
+Experience
+Brightloop - Senior SRE
+- Set up dashboards and alerts that reduced time to detect outages.
+- Built deployment pipelines that shipped changes safely several times a day.
+- Right-sized cloud resources, saving about 20% on monthly spend.
+- Led on-call response and cut mean time to recovery by 50%.
+
+Skills: shell scripting, sre, go language, terraform, python 3, prometheus, k8s, vulnerability scanning, red teaming
+Education: B.S. in Computer Science

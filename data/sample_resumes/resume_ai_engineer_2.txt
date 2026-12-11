@@ -1,0 +1,12 @@
+Casey Candidate
+Summary: 5 years of experience as a llm application engineer.
+
+Experience
+Redwood Cloud - Agentic AI Engineer
+- Built an automation system that triages support tickets using language models and routes them to the right team.
+- Cut model cost by 35% through prompt trimming and caching.
+- Implemented document search with embeddings so answers cite their sources.
+- Deployed the service behind an API used by several internal teams.
+
+Skills: llms, rag, django, containerization, faiss, langchain, langgraph, query writing, salesforce
+Education: B.S. in Computer Science

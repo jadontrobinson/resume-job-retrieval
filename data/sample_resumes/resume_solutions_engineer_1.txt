@@ -1,0 +1,12 @@
+Taylor Candidate
+Summary: 4 years of experience as a solutions engineer.
+
+Experience
+Cedar Energy - Technical Solutions Architect
+- Turned field feedback into features that the product team shipped.
+- Wrote guides adopted by other customers.
+- Connected the product to customer databases and third-party systems.
+- Resolved urgent customer incidents, keeping a key account renewed.
+
+Skills: crm, sql, docker, ec2, llm, api design, pandas scripts, s3, go language
+Education: B.S. in Computer Science

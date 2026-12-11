@@ -1,0 +1,12 @@
+Morgan Candidate
+Summary: 2 years of experience as a product manager, growth.
+
+Experience
+Harbor Analytics - Product Manager
+- Aligned sales, support, and engineering on a quarterly plan.
+- Interviewed customers weekly and turned insights into prioritized requirements.
+- Wrote clear specs and managed trade-offs under tight deadlines.
+- Defined success metrics and reviewed results after every release.
+
+Skills: stakeholder management, agile, visual storytelling, customer interviews, controlled experiments, sql, roadmap, generative ai, api design
+Education: B.S. in Computer Science

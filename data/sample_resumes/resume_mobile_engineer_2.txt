@@ -1,0 +1,12 @@
+Alex Candidate
+Summary: 1 years of experience as a android engineer.
+
+Experience
+Delta Commerce - Mobile Software Engineer
+- Shipped an app feature used by over a million people.
+- Fixed crashes and raised crash-free sessions to 99.8%.
+- Migrated legacy screens to a modern declarative UI framework.
+- Implemented offline sync so users could work without connectivity.
+
+Skills: swiftui, rest apis, unit tests, kotlin, swift, cross-platform mobile, android, test automation, component-based ui
+Education: B.S. in Computer Science

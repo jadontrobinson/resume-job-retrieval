@@ -1,0 +1,12 @@
+Jordan Candidate
+Summary: 2 years of experience as a machine learning engineer.
+
+Experience
+Ember AI - Senior Machine Learning Engineer
+- Reduced inference latency by 40% by quantizing models and batching requests.
+- Ran offline and online experiments to validate each model release.
+- Set up dashboards that alert when prediction quality degrades.
+- Created a feature pipeline feeding both offline training and online predictions.
+
+Skills: pytorch, keras, aws, relational databases, containers, python, container orchestration, vector databases, containerization
+Education: B.S. in Computer Science

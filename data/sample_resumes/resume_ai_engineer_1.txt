@@ -1,0 +1,12 @@
+Morgan Candidate
+Summary: 6 years of experience as a applied ai engineer.
+
+Experience
+Pinecrest Software - Agentic AI Engineer
+- Implemented document search with embeddings so answers cite their sources.
+- Wrote evaluation harnesses to catch regressions before each release.
+- Cut model cost by 35% through prompt trimming and caching.
+- Built an automation system that triages support tickets using language models and routes them to the right team.
+
+Skills: large language models, python, prompts, containerization, langchain, agent frameworks, agents, salesforce, integration guides
+Education: B.S. in Computer Science

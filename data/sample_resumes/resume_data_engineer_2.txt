@@ -1,0 +1,12 @@
+Jordan Candidate
+Summary: 6 years of experience as a streaming data engineer.
+
+Experience
+Tandem Robotics - Data Engineer
+- Built incremental loads that moved millions of rows per day into the warehouse.
+- Designed star-schema models used by analysts across the company.
+- Tuned slow queries, reducing warehouse spend by 25%.
+- Wrote tests that caught schema changes before they broke reports.
+
+Skills: airflow, streaming data, batch pipelines, cloud data warehouse, ec2, dbt, spark, go language, cloud infrastructure
+Education: B.S. in Computer Science

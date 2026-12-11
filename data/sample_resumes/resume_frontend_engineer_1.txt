@@ -1,0 +1,12 @@
+Taylor Candidate
+Summary: 2 years of experience as a senior frontend engineer.
+
+Experience
+Willow Finance - Senior Frontend Engineer
+- Integrated the interface with REST and GraphQL services.
+- Added end-to-end tests that cut UI regressions.
+- Rebuilt the dashboard in React, improving load time by 45%.
+- Created reusable components adopted by three product teams.
+
+Skills: automated testing, git, javascript, ts, graphql, deployment pipelines, api design, uikit, jetpack compose
+Education: B.S. in Computer Science

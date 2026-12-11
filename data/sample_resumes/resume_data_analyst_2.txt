@@ -1,0 +1,12 @@
+Morgan Candidate
+Summary: 6 years of experience as a data analyst.
+
+Experience
+Tandem Robotics - Business Intelligence Analyst
+- Wrote queries to track marketing campaign performance across channels.
+- Built executive dashboards that replaced manual weekly spreadsheets.
+- Automated recurring reports, saving ten hours per week.
+- Presented monthly trends to finance and operations leaders.
+
+Skills: python, visualizations, looker, powerbi, cross-functional stakeholders, query writing, spreadsheets, writing queries, kafka
+Education: B.S. in Computer Science

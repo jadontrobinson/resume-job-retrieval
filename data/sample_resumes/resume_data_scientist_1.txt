@@ -1,0 +1,12 @@
+Taylor Candidate
+Summary: 2 years of experience as a data scientist, growth.
+
+Experience
+Tandem Robotics - Applied Scientist
+- Forecasted weekly demand to guide inventory planning.
+- Designed randomized tests that quantified a 5% conversion improvement.
+- Cleaned and joined messy data from several sources into analysis-ready tables.
+- Modeled customer churn with logistic regression and boosted trees, informing a retention campaign.
+
+Skills: pandas, python 3, visualizations, machine learning, hypothesis testing, gradient boosting, randomized tests, langchain, large language models
+Education: B.S. in Computer Science

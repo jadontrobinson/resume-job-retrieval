@@ -1,0 +1,12 @@
+Casey Candidate
+Summary: 6 years of experience as a data scientist, growth.
+
+Experience
+Silverline Health - Applied Scientist
+- Presented weekly findings to leadership and recommended roadmap changes.
+- Cleaned and joined messy data from several sources into analysis-ready tables.
+- Forecasted weekly demand to guide inventory planning.
+- Built dashboards tracking core business metrics for the growth team.
+
+Skills: tableau, machine learning, data visualization, sql, numpy, hypothesis testing, randomized tests, keras, python
+Education: B.S. in Computer Science

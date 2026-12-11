@@ -1,0 +1,12 @@
+Sam Candidate
+Summary: 5 years of experience as a detection engineer.
+
+Experience
+Northwind Labs - Detection Engineer
+- Led response to a phishing incident and documented lessons learned.
+- Scanned dependencies and containers for known weaknesses in CI.
+- Trained engineers on secure coding practices.
+- Performed assessments on web applications and tracked fixes to closure.
+
+Skills: pandas scripts, unix, threat detection, identity and access management, incident response, red teaming, secure cloud configuration, cloud infrastructure, python
+Education: B.S. in Computer Science

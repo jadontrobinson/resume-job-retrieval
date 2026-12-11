@@ -1,0 +1,12 @@
+Alex Candidate
+Summary: 4 years of experience as a customer engineer.
+
+Experience
+Brightloop - Implementation Engineer
+- Connected the product to customer databases and third-party systems.
+- Turned field feedback into features that the product team shipped.
+- Ran workshops that trained users and drove adoption.
+- Resolved urgent customer incidents, keeping a key account renewed.
+
+Skills: containerization, gpt, crm, cloud infrastructure, javascript, relational databases, python, gpt, langgraph
+Education: B.S. in Computer Science

@@ -1,0 +1,12 @@
+Jordan Candidate
+Summary: 5 years of experience as a business intelligence analyst.
+
+Experience
+Redwood Cloud - Marketing Analyst
+- Standardized metric definitions across teams.
+- Found a pricing anomaly that recovered revenue.
+- Automated recurring reports, saving ten hours per week.
+- Presented monthly trends to finance and operations leaders.
+
+Skills: data visualization, hypothesis testing, tableau, pandas, pandas scripts, demand planning, google sheets, amazon web services, pandas scripts
+Education: B.S. in Computer Science
